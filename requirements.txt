@@ -1,0 +1,4 @@
+numpy
+matplotlib
+# tkinter is part of the Python standard library on most installations
+pyqt5
